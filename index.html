@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fluidez — learn Castilian Spanish for real conversations with your family and friends. Scenario phrasebooks, spaced review, listening and microphone speaking drills.">
+<meta name="theme-color" content="#c1440e">
+<title>Fluidez · Castilian Spanish for real life</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23c1440e'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='38' font-weight='700' fill='white' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#app">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/" aria-label="Fluidez — home">
+      <span class="brand-mark" aria-hidden="true">F</span>
+      <span class="brand-text">
+        <strong>Fluidez</strong>
+        <small>Castilian Spanish for real life</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#/" data-route="home">Home</a>
+      <a href="#/escenarios" data-route="escenarios">Scenarios</a>
+      <a href="#/repaso" data-route="repaso">Review</a>
+      <a href="#/escuchar" data-route="escuchar">Listen</a>
+      <a href="#/hablar" data-route="hablar">Speak</a>
+      <a href="#/verbos" data-route="verbos">Verbs</a>
+      <a href="#/guia" data-route="guia">Guide</a>
+    </nav>
+
+    <a class="icon-link" href="#/ajustes" aria-label="Settings" title="Settings">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 0 1-4 0v-.09A1.7 1.7 0 0 0 8.9 19.3a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.7 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 0 1 0-4h.09A1.7 1.7 0 0 0 4.7 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.7a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 0 1 4 0v.09A1.7 1.7 0 0 0 15 4.7a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.3 9v.09c.04.65.5 1.2 1.13 1.38H21a2 2 0 0 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1.03Z"/></svg>
+    </a>
+
+    <div class="header-stats" id="header-stats"></div>
+  </div>
+</header>
+
+<main id="app" class="wrap" tabindex="-1"></main>
+
+<footer class="wrap site-footer">
+  <p>Fluidez · built for family dinners, phone calls and everyday life in Spain. Progress is saved in this browser only.</p>
+  <p class="muted">Best in Chrome or Edge for microphone scoring. Audio uses your device's Spanish voice.</p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p class="wrap">This app needs JavaScript enabled.</p></noscript>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
